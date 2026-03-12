@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Front-end</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body id="inicio">
+
+  <header>
+    <h1>Bem-vindo ao Site do João</h1>
+    <nav>
+      <a href="#inicio"><i class="fas fa-home"></i> Início</a>
+      <a href="#bemvindo">Bem-vindo</a>
+      <a href="#quemsomos">Quem Somos</a>
+      <a href="#oque">O Que Fazemos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="bemvindo">
+    <h2>Bem-vindo</h2>
+    <div class="cards">
+      <div class="card">
+        <i class="fas fa-handshake"></i>
+        <h3>Conexão</h3>
+        <p>Nosso objetivo é criar pontes entre pessoas e ideias.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-bullseye"></i>
+        <h3>Missão</h3>
+        <p>Transformar o digital em algo acessível e inspirador.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-star"></i>
+        <h3>Qualidade</h3>
+        <p>Entregamos sempre com excelência e dedicação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quemsomos">
+    <h2>Quem Somos</h2>
+    <div class="cards">
+      <div class="card">
+        <i class="fas fa-users"></i>
+        <h3>Equipe</h3>
+        <p>Um time apaixonado por tecnologia e inovação.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Ideias</h3>
+        <p>Buscamos soluções criativas para cada desafio.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-globe"></i>
+        <h3>Impacto</h3>
+        <p>Levamos transformação digital para o mundo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="oque">
+    <h2>O Que Fazemos</h2>
+    <div class="cards">
+      <div class="card">
+        <i class="fas fa-code"></i>
+        <h3>Desenvolvimento</h3>
+        <p>Sites, sistemas e soluções digitais sob medida.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-paint-brush"></i>
+        <h3>Design</h3>
+        <p>Experiências visuais modernas e criativas.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Estratégia</h3>
+        <p>Planejamento para crescimento sustentável online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Quer conversar diretamente comigo? Clique no botão abaixo ou envie um email.</p>
+    <a class="btn-whatsapp" href="https://api.whatsapp.com/send?phone=5522997226047&text=Olá%20João!" target="_blank">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+
+    <form class="form-email">
+      <label for="email">Ou envie um email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Seu email" required>
+      <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section id="comentario">
+    <h2>Deixe seu Comentário</h2>
+    <form class="form-comentario">
+      <textarea placeholder="Escreva seu comentário aqui..." required></textarea>
+      <button type="submit">Enviar Comentário</button>
+    </form>
+  </section>
+
+  <footer id="topo">
+    <p>© 2026 - Desenvolvido por João</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
